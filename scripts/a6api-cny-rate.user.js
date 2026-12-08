@@ -4,7 +4,8 @@
 // @version      0.6.1
 // @description  按实时美元汇率换算 A6api 日志页的收益与每行金额(汇率取 2 位小数,结果保留完整小数)
 // @author       LR
-// @match        https://a6api.vip/*
+// @include      https://a6api.*/*
+// @include      https://*.a6api.*/*
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_xmlhttpRequest
